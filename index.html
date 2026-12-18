@@ -1,0 +1,214 @@
+<!DOCTYPE html>
+<html lang="en"><head><meta charset="utf-8">
+<title>Behind the Label: sustainable beauty, decoded</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml;base64,PHN2ZyB2aWV3Qm94PSIwIDAgMTAwIDEwMCIgcm9sZT0iaW1nIiBhcmlhLWxhYmVsPSJCZWhpbmQgdGhlIExhYmVsIGxvZ286IGEgZmxhc2sgd2l0aCBhIGxlYWYgYW5kIGEgZHJvcCI+PHBhdGggZD0iTTMxIDY2aDM4bDkgMTZjMiA0LTEgOC02IDhIMjhjLTUgMC04LTQtNi04eiIgZmlsbD0iIzlmY2ZhZSIvPjxwYXRoIGQ9Ik00MCAxNGgyMHY2aC0zdjIwbDIxIDM3YzMgNi0xIDEzLTggMTNIMzBjLTcgMC0xMS03LTgtMTNsMjEtMzdWMjBoLTN6IiBmaWxsPSJub25lIiBzdHJva2U9IiMyZjZiNGEiIHN0cm9rZS13aWR0aD0iNCIgc3Ryb2tlLWxpbmVqb2luPSJyb3VuZCIvPjxwYXRoIGQ9Ik01MiAyMEM1MiA4IDYyIDIgNzggM2MwIDEzLTkgMTktMjYgMTd6IiBmaWxsPSIjNGY4YTVmIi8+PHBhdGggZD0iTTE4IDI4YzQgNiA2IDkgNiAxMmE2IDYgMCAwIDEtMTIgMGMwLTMgMi02IDYtMTJ6IiBmaWxsPSIjZjJhMWJiIi8+PC9zdmc+">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@600;800&family=Instrument+Serif:ital@0;1&family=DM+Sans:wght@400;600&display=swap">
+<style>
+:root{--ink:#241c3d;--mint:#c8f0e0;--lil:#ddd2ff;--pink:#ffd3e4;--sun:#fff27a;--note:#fffbe3;--line:#d8cdf0}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;color:var(--ink);font:400 1.05rem/1.6 "DM Sans",system-ui,sans-serif;background:linear-gradient(165deg,#d7f5e9,#e3d9ff 48%,#ffd8e6) fixed;overflow-x:hidden}
+h1,h2,h3,.hd{font-family:"Bricolage Grotesque","Trebuchet MS",sans-serif;font-weight:800;line-height:1;margin:0}
+em{font:italic 400 1.12em "Instrument Serif",Georgia,serif}
+.wrap{max-width:1000px;margin:0 auto;padding:0 20px}
+header{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:8px;padding:18px 0}
+header .hd{font-size:1.2rem}nav a{color:var(--ink);text-decoration:none;font-weight:600;margin-left:14px;font-size:.95rem}nav a:hover{text-decoration:underline}
+h1{font-size:clamp(2.8rem,9vw,6rem);letter-spacing:-.04em;text-align:center;margin:26px 0 8px}
+.tag{text-align:center;margin:0 auto 26px;max-width:40ch}
+h2{font-size:clamp(2rem,6vw,3.3rem);letter-spacing:-.03em;margin-bottom:10px}
+section{padding-top:70px}.sub{margin:0 0 18px;max-width:52ch}
+.frame{background:#fff;padding:12px 12px 12px;box-shadow:0 10px 28px #2a1f5a26;transform:rotate(-.8deg)}
+.vid{aspect-ratio:16/9;background:var(--lil);display:flex;align-items:center;justify-content:center;text-align:center;padding:16px}
+.vid iframe{width:100%;height:100%;border:0}
+.note{position:relative;background:var(--note);padding:22px 20px 18px;box-shadow:0 6px 18px #2a1f5a22;transform:rotate(1.4deg);max-width:520px;margin:26px auto 0}
+.note::before{content:"";position:absolute;top:-12px;left:50%;width:90px;height:24px;margin-left:-45px;background:#ffffffb0;transform:rotate(-3deg);box-shadow:0 1px 4px #0002}
+.note p{margin:0}
+.dec{display:grid;grid-template-columns:1fr 1fr;gap:28px;align-items:start}
+@media(max-width:760px){.dec{grid-template-columns:1fr}}
+.drop{display:flex;align-items:center;justify-content:center;text-align:center;min-height:290px;background:#fff;border:3px dashed var(--ink);border-radius:22px;cursor:pointer;font:800 1.5rem "Bricolage Grotesque";padding:14px;overflow:hidden}
+.drop img{max-width:100%;max-height:440px;border-radius:12px}
+.drop:focus-within{outline:3px solid var(--ink);outline-offset:3px}
+input[type=search],textarea{width:100%;font:inherit;color:var(--ink);background:#fff;border:2px solid var(--ink);border-radius:99px;padding:10px 18px;margin-top:12px}
+textarea{border-radius:18px;min-height:80px}
+button{font:600 1rem "DM Sans";cursor:pointer;border:2px solid var(--ink);border-radius:99px;padding:9px 18px;background:#fff;color:var(--ink)}
+button:hover{background:var(--sun)}.go{background:var(--ink);color:#fff}.go:hover{background:#4a3a86;color:#fff}
+:focus-visible{outline:3px solid var(--ink);outline-offset:2px}
+.hint{font-size:.92rem;margin:8px 0 0;min-height:1.4em}
+.score{background:var(--mint);border-radius:16px;padding:8px 16px;margin-bottom:12px;font-weight:600}
+details.it{background:#fff;border:2px solid var(--ink);border-radius:18px;padding:10px 16px;margin-bottom:10px}
+summary{cursor:pointer;list-style:none;font-weight:600}summary::-webkit-details-marker{display:none}
+summary::after{content:"+";float:right;font-weight:800}details[open]>summary::after{content:"−"}
+.num{font-family:"Bricolage Grotesque";font-weight:800;margin-right:6px}
+.chipt{display:inline-block;font-size:.82rem;font-weight:600;border-radius:99px;padding:1px 10px;margin:4px 6px 0 0}
+.g{background:#c9f1dc;color:#14663f}.m{background:#ffe9a8;color:#7a5200}.b{background:#ffc9d6;color:#9a2142}
+.part{border-radius:12px;padding:8px 12px;margin-top:8px}.part b{display:block;font-family:"Bricolage Grotesque"}
+.p1{background:var(--mint)}.p2{background:var(--lil)}.p3{background:var(--sun)}.p4{background:var(--pink)}
+.swaps{display:grid;gap:10px}.sw{background:#fff;border:2px solid var(--ink);border-radius:99px;padding:10px 20px;display:flex;gap:10px;align-items:center;flex-wrap:wrap}
+.sw .f{background:#ffc9d6;border-radius:99px;padding:1px 12px;font-weight:600}.sw .t{background:#c9f1dc;border-radius:99px;padding:1px 12px;font-weight:600}
+.row{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0}.on{background:var(--lil)}
+.box{background:#fff;border:2px solid var(--ink);border-radius:20px;padding:16px 20px;margin-top:12px}
+.proto{min-height:260px;background:#fff;border:3px dashed var(--ink);border-radius:22px;display:flex;align-items:center;justify-content:center;text-align:center;padding:16px;overflow:hidden}
+.proto img{max-width:100%;border-radius:12px}
+.poster{background:var(--sun);border:4px solid var(--ink);border-radius:26px;padding:28px;max-width:640px;margin:0 auto;transform:rotate(-.6deg)}
+.poster h3{font-size:2.1rem;margin-bottom:14px}.poster ol{padding-left:22px;margin:0 0 12px}.poster li{margin-bottom:8px}
+.stats{display:grid;grid-template-columns:repeat(auto-fit,minmax(200px,1fr));gap:16px}
+.stat{background:#fff;border:2px solid var(--ink);border-radius:22px;padding:18px;text-align:center}.stat .hd{font-size:2.4rem}
+.cmt{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:20px}.cmt .note{margin:0;transform:rotate(-1deg)}.cmt .note:nth-child(2n){transform:rotate(1.2deg)}
+.photos{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:18px;margin:16px 0}
+.photos .frame{transform:rotate(1deg)}.photos .frame:nth-child(2n){transform:rotate(-1.4deg)}
+.ph{aspect-ratio:4/3;background:var(--lil);display:flex;align-items:center;justify-content:center;text-align:center;padding:10px;font-size:.9rem}.ph img{width:100%;height:100%;object-fit:cover}
+.exp{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:18px;margin-top:18px}.exp .note{margin:0;max-width:none}
+.brand{display:flex;align-items:center;gap:10px}
+.logo-s{border-radius:50%;border:2px solid var(--ink);background:#faf6e4}
+.logo-l{display:block;margin:10px auto 0;width:min(260px,60vw);height:auto;border-radius:50%;border:4px solid var(--ink);background:#faf6e4;box-shadow:0 10px 28px #2a1f5a26;transform:rotate(-3deg)}
+.logo-s,.logo-l{display:flex;align-items:center;justify-content:center;border-radius:50%;border:3px solid var(--ink);background:#faf6e4}
+.logo-s{width:46px;height:46px;padding:5px;border-width:2px}.logo-s svg,.logo-l svg{width:100%;height:100%}
+.logo-l{width:min(190px,50vw);aspect-ratio:1;padding:22px;margin:10px auto 0;box-shadow:0 10px 28px #2a1f5a26;transform:rotate(-3deg)}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:16px}
+.vids{display:grid;grid-template-columns:repeat(4,1fr);gap:16px}
+@media(max-width:900px){.vids{grid-template-columns:repeat(2,1fr)}}@media(max-width:520px){.vids{grid-template-columns:1fr}}
+.tp{display:block;text-decoration:none;color:var(--ink)}.tpb{aspect-ratio:16/9;display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:12px;gap:4px;font:800 1.05rem/1.2 "Bricolage Grotesque";background:var(--pink)}.tpb span{font-size:2rem}
+.vids .tp:nth-child(2n) .tpb{background:var(--lil)}.vids .tp:nth-child(3n) .tpb{background:var(--mint)}.vc p{font-size:.92rem}
+.flip{perspective:800px;height:200px;background:none;border:0;padding:0;border-radius:22px}.flip:hover{background:none}
+.fi{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
+.flip.on .fi{transform:rotateY(180deg)}
+.fa,.fb{position:absolute;inset:0;backface-visibility:hidden;border:3px solid var(--ink);border-radius:22px;padding:16px;display:flex;align-items:center;justify-content:center;text-align:center}
+.fa{background:var(--pink);font:800 1.2rem/1.25 "Bricolage Grotesque"}.fb{transform:rotateY(180deg);background:var(--sun);font-size:.95rem;line-height:1.4}
+.cards .flip:nth-child(2n) .fa{background:var(--lil)}.cards .flip:nth-child(3n) .fa{background:var(--mint)}
+.vc{background:#fff;border:2px solid var(--ink);border-radius:18px;overflow:hidden}
+.vt{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;border-radius:0;padding:0;background:#241c3d center/cover}
+.vt:hover{background-color:#241c3d}.vt span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.6rem;color:#fff}
+.vc iframe{width:100%;aspect-ratio:16/9;border:0;display:block}.vc p{margin:0;padding:10px 14px}
+.cmt a.btn{display:inline-block;margin-top:10px;text-decoration:none;border:2px solid var(--ink);border-radius:99px;padding:7px 16px;font-weight:600;color:var(--ink);background:#fff}
+@media(prefers-reduced-motion:reduce){.fi{transition:none}}
+footer{margin:70px 0 40px}footer .note{max-width:680px;font-size:.92rem}
+@media print{body *{visibility:hidden}.poster,.poster *{visibility:visible}.poster{position:absolute;left:0;top:0;width:100%;transform:none}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style></head><body><div class="wrap">
+<header><span class="hd brand"><span class="logo-s"><svg viewBox="0 0 100 100" role="img" aria-label="Behind the Label logo: a flask with a leaf and a drop"><path d="M31 66h38l9 16c2 4-1 8-6 8H28c-5 0-8-4-6-8z" fill="#9fcfae"/><path d="M40 14h20v6h-3v20l21 37c3 6-1 13-8 13H30c-7 0-11-7-8-13l21-37V20h-3z" fill="none" stroke="#2f6b4a" stroke-width="4" stroke-linejoin="round"/><path d="M52 20C52 8 62 2 78 3c0 13-9 19-26 17z" fill="#4f8a5f"/><path d="M18 28c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#f2a1bb"/></svg></span> behind the label</span><nav><a href="#decode">decode</a><a href="#swaps">swaps</a><a href="#myths">myths</a><a href="#poster">poster</a><a href="#stats" id="navstats">stats</a></nav></header>
+
+<div class="logo-l"><svg viewBox="0 0 100 100" role="img" aria-label="Behind the Label logo: a flask with a leaf and a drop"><path d="M31 66h38l9 16c2 4-1 8-6 8H28c-5 0-8-4-6-8z" fill="#9fcfae"/><path d="M40 14h20v6h-3v20l21 37c3 6-1 13-8 13H30c-7 0-11-7-8-13l21-37V20h-3z" fill="none" stroke="#2f6b4a" stroke-width="4" stroke-linejoin="round"/><path d="M52 20C52 8 62 2 78 3c0 13-9 19-26 17z" fill="#4f8a5f"/><path d="M18 28c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#f2a1bb"/></svg></div>
+<h1>behind the <em>label</em></h1>
+<p class="tag" style="text-align:center">most beauty labels read like a secret code. let’s crack it: what’s inside, what it does, and what it costs the planet.</p>
+<div class="frame"><div class="vid" id="vid"><p>🎬 intro video coming soon</p></div></div>
+<div class="note"><p><b>sustainable beauty</b> means products that are kind to your skin <em>and</em> the planet: less plastic, responsibly sourced ingredients, and honest labels.</p></div>
+
+<section id="decode"><h2>decode your <em>label</em></h2>
+<p class="sub">snap a photo of the ingredient list on the back of a product, or search an ingredient by name.</p>
+<div class="dec"><div>
+<label class="drop" id="drop"><span id="dropt">click to upload<br>a photo of the ingredients</span><input type="file" id="ph" accept="image/*" hidden></label>
+<input type="search" id="q" placeholder="🔍 search an ingredient (shea, retinol…)" aria-label="Search an ingredient">
+<p class="hint" id="st" aria-live="polite"></p>
+<div id="fix" hidden><textarea id="txt" aria-label="Text read from your photo"></textarea><div class="row"><button class="go" id="again">decode this text</button></div></div>
+</div><div id="results" aria-live="polite"><p>your results will show up here.</p></div></div></section>
+
+<section id="swaps"><h2>eco <em>swaps</em></h2><p class="sub">small switches that are kinder to the planet.</p><div class="swaps" id="swl"></div></section>
+
+
+<section id="myths"><h2>myth or <em>buster</em></h2><p class="sub">tap a card to flip it and bust the myth.</p><div class="cards" id="mythg"></div></section>
+
+<section id="poster"><h2>how to read a <em>label</em></h2><p class="sub">a poster you can print and share.</p>
+<div class="poster"><h3>read the label in 5 steps 🔍</h3><ol>
+<li><b>order matters.</b> ingredients go from most to least, so the first few make up most of it.</li>
+<li><b>scientific names are normal.</b> tocopherol is just vitamin E.</li>
+<li><b>“parfum” hides a mix.</b> choose fragrance-free if your skin is sensitive.</li>
+<li><b>spot red flags.</b> plastic beads (polyethylene), oxybenzone, and unlabelled “fairness” creams.</li>
+<li><b>check the planet.</b> look for certified palm oil, refills and recyclable packs. the open-jar symbol shows how many months it stays fresh once opened.</li></ol>
+<p class="hd" style="font-size:1.1rem">behind the label: know what goes on your skin.</p></div>
+<div class="row" style="justify-content:center;margin-top:16px"><button class="go" onclick="window.print()">🖨️ print or save as PDF</button></div></section>
+
+<section id="stats"><h2>by the <em>numbers</em></h2><p class="sub">real numbers only, updated from my visitor counter and feedback form.</p>
+<div class="stats" id="statl"></div><div class="cmt" id="cmt"></div>
+<div class="row" id="fbrow" style="margin-top:18px"></div></section>
+
+
+<footer><div class="note"><p><b>disclaimer:</b> behind the label is for learning and is not medical advice. if you have a skin problem, allergies or you’re pregnant, ask a doctor or a trusted adult. ratings are simplified summaries and can change with the amount used in a product. ingredient photos are read by software and may contain mistakes.</p></div></footer>
+</div>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5.1.1/dist/tesseract.min.js"></script>
+<script>
+/* ===== EDIT THESE ===== */
+var VIDEO_ID="";            // YouTube ID (the part after v= in the link)
+var STATS={visitors:"",likes:"",decoded:""};   // fill with REAL numbers, e.g. "230+"
+var COMMENTS=[];            // e.g. [{text:"Now I read labels!",who:"Grade 10 student"}]
+var POSTER_IMG="";          // poster image file (or ask for it to be embedded)
+var FEEDBACK_URL="";        // your Google Form link
+/* ===== INGREDIENT LIBRARY ===== */
+var DB=[
+{n:"Water",a:["aqua","water","eau"],f:"The base of most products",s:"g",e:"m",h:"Dissolves other ingredients and keeps products light.",m:"H₂O: two hydrogen atoms and one oxygen atom.",t:"Totally safe. The impact is the huge amount of water used to make and rinse products."},
+{n:"Glycerin",a:["glycerin","glycerol"],f:"Holds water in your skin",s:"g",e:"m",h:"Keeps skin soft and hydrated.",m:"A small sugar-alcohol molecule (C₃H₈O₃) made from plant oils like coconut or soy.",t:"Gentle for almost everyone. Some glycerin comes from palm oil, so look for sustainable sourcing."},
+{n:"Hyaluronic acid",a:["hyaluronic acid","sodium hyaluronate"],f:"Super hydrator",s:"g",e:"g",h:"Plumps and hydrates the top layer of skin.",m:"A long chain of repeating sugar-like units, usually grown by bacteria in tanks (fermentation).",t:"Very gentle, and fermentation has a low footprint."},
+{n:"Niacinamide",a:["niacinamide","nicotinamide"],f:"Skin-barrier helper",s:"g",e:"g",h:"Calms redness, balances oily skin, evens skin tone.",m:"Vitamin B3, made in a lab.",t:"Well studied and gentle at about 2–5%."},
+{n:"Retinol",a:["retinol","retinyl palmitate"],f:"Skin-renewal booster",s:"m",e:"g",h:"Fades acne marks and smooths fine lines.",m:"A form of vitamin A made in a lab. Skin converts it to its active form.",t:"Strong stuff. It can dry and irritate and makes skin sun-sensitive. Not for pregnancy. Mostly for adults, so ask a doctor first."},
+{n:"Salicylic acid",a:["salicylic acid"],f:"Pore cleaner (BHA)",s:"m",e:"g",h:"Clears blocked pores and blackheads.",m:"First found in willow bark, now mostly made in labs. It dissolves in oil, so it can get inside pores.",t:"Works well on acne at up to 2% but can dry skin out. Start slowly."},
+{n:"Sodium lauryl sulfate",a:["sodium lauryl sulfate","sls","sodium laureth sulfate"],f:"Foaming cleanser",s:"m",e:"m",h:"Makes shampoo and face wash foam and lifts away oil and dirt.",m:"Made from lauryl alcohol (from coconut or palm kernel oil) reacted with sulfur compounds.",t:"Can strip and irritate dry or sensitive skin. Check the palm oil source."},
+{n:"Cocamidopropyl betaine",a:["cocamidopropyl betaine"],f:"Gentle cleanser",s:"g",e:"m",h:"Cleans softly and makes foam creamier.",m:"Coconut fatty acids joined to a small amine-based part.",t:"Milder than sulfates. Coconut-based but sometimes linked with palm fractions."},
+{n:"Dimethicone",a:["dimethicone"],f:"Silicone for a silky feel",s:"g",e:"b",h:"Smooths skin and hair and helps lock in moisture.",m:"A chain of silicon and oxygen atoms, made from sand (silica) in a factory.",t:"Safe on skin, but it breaks down very slowly in nature.",w:"Plant oils like jojoba or squalane for slip"},
+{n:"Polyethylene",a:["polyethylene"],f:"Plastic scrub beads",s:"b",e:"b",h:"Only gives a scrubby feel.",m:"Plastic made from petroleum.",t:"A microplastic that washes into rivers and seas. Banned in rinse-off products in many countries.",w:"Walnut shell powder, sugar or coffee grounds"},
+{n:"Phenoxyethanol",a:["phenoxyethanol"],f:"Preservative",s:"g",e:"g",h:"Stops bacteria and mould from growing in your product.",m:"Made in a lab from phenol and ethylene oxide. A tiny amount also occurs in green tea.",t:"Safe up to 1%. Products with water need preservatives."},
+{n:"Methylparaben",a:["methylparaben","propylparaben","paraben","parabens"],f:"Preservative",s:"m",e:"m",h:"Keeps products fresh for longer.",m:"Made from p-hydroxybenzoic acid, a compound also found in blueberries.",t:"Regulators allow low levels and evidence of harm there is weak, but many brands avoid it."},
+{n:"Zinc oxide",a:["zinc oxide"],f:"Mineral sunscreen",s:"g",e:"g",h:"Blocks UVA and UVB rays. Also soothes skin (used in nappy cream).",m:"Zinc metal combined with oxygen: a white mineral powder.",t:"Gentle and widely seen as reef-friendly in non-nano form."},
+{n:"Oxybenzone",a:["oxybenzone","benzophenone-3"],f:"Chemical sunscreen filter",s:"m",e:"b",h:"Absorbs UV rays.",m:"A lab-made organic compound.",t:"Linked to coral damage. Hawaii restricts it.",w:"Zinc oxide sunscreen"},
+{n:"Palm oil derivatives",a:["sodium palmate","sodium palm kernelate","palm oil","elaeis guineensis oil","palmitic acid"],f:"Soap base and softener",s:"g",e:"b",h:"Makes soap hard and lathery.",m:"Fats from the fruit of oil palm trees.",t:"Fine for skin, but linked to rainforest loss unless certified.",w:"Look for RSPO-certified or palm-free"},
+{n:"Fragrance",a:["parfum","fragrance"],f:"Scent",s:"m",e:"m",h:"Makes products smell nice.",m:"A secret mix of natural extracts and lab-made scent molecules. Brands don’t have to list each one.",t:"A common cause of allergies.",w:"Fragrance-free products"},
+{n:"Shea butter",a:["butyrospermum parkii butter","shea butter","butyrospermum parkii"],f:"Rich moisturiser",s:"g",e:"g",h:"Deeply moisturises dry skin, soothes it and shields it from wind and dry weather.",m:"A fat pressed from African shea tree nuts. It is mostly stearic and oleic fatty acids with some vitamin E.",t:"Nourishing and well tolerated. Often gathered by women’s cooperatives, so fair-trade buying helps livelihoods."},
+{n:"Tocopherol",a:["tocopherol","vitamin e","tocopheryl acetate"],f:"Antioxidant (vitamin E)",s:"g",e:"g",h:"Stops oils going rancid and helps protect skin.",m:"Vitamin E, taken from vegetable oils such as sunflower or soy.",t:"Low risk."},
+{n:"Mercury compounds",a:["mercurous chloride","calomel","hydrargyri","mercury","hydrargyri chloridum"],f:"Illegal skin lightener",s:"b",e:"b",h:"Nothing safe. It lightens by damaging skin’s colour cells.",m:"A toxic heavy metal.",t:"Banned in cosmetics. It harms kidneys and the nervous system and pollutes water. Stop using the product and tell a trusted adult."},
+{n:"Panthenol",a:["panthenol","dexpanthenol","provitamin b5"],f:"Soothing hydrator (pro-vitamin B5)",s:"g",e:"g",h:"Hydrates, soothes and helps dry or irritated skin recover.",m:"Made in a lab. Skin turns it into vitamin B5.",t:"Very gentle and well tolerated."},
+{n:"Squalane",a:["squalane"],f:"Lightweight moisturiser",s:"g",e:"g",h:"Softens skin without feeling greasy.",m:"Made from squalene, which comes from olives or sugarcane, then hydrogenated to make it stable.",t:"Choose plant-derived squalane. Older products sometimes used shark liver."},
+{n:"Jojoba oil",a:["simmondsia chinensis seed oil","jojoba oil"],f:"Skin-like plant oil",s:"g",e:"g",h:"Moisturises and is similar to the oil skin makes itself.",m:"A liquid wax pressed from the seeds of the jojoba shrub.",t:"Well tolerated. Look for responsibly sourced oil."},
+{n:"Aloe vera",a:["aloe barbadensis leaf juice","aloe vera","aloe barbadensis leaf extract"],f:"Soothing plant gel",s:"g",e:"g",h:"Cools and hydrates skin, often used after sun.",m:"The gel from inside aloe leaves, mostly water with sugars and plant compounds.",t:"Gentle for most, but a few people are allergic."},
+{n:"Vitamin C",a:["ascorbic acid","l-ascorbic acid","sodium ascorbyl phosphate","ascorbyl glucoside"],f:"Antioxidant and brightener",s:"m",e:"g",h:"Helps protect skin from damage and fade dark marks.",m:"Made from glucose (a sugar) in a factory.",t:"Can sting at high strengths and goes off quickly in light and air. Use sunscreen. Ask a trusted adult before using strong serums."},
+{n:"Lactic acid",a:["lactic acid"],f:"Gentle exfoliating acid (AHA)",s:"m",e:"g",h:"Gently loosens dead skin cells and hydrates.",m:"Made by fermenting sugars, the same acid found in yoghurt.",t:"Can sting and make skin sun-sensitive. Use sunscreen."},
+{n:"Glycolic acid",a:["glycolic acid"],f:"Exfoliating acid (AHA)",s:"m",e:"g",h:"Smooths rough skin and fades marks by loosening dead cells.",m:"The smallest AHA. Found in sugarcane and also made in labs.",t:"Stronger and can irritate. Use sunscreen, and ask a trusted adult or doctor first."},
+{n:"Ceramides",a:["ceramide np","ceramide ap","ceramide eop","ceramide","ceramides"],f:"Skin-barrier fats",s:"g",e:"g",h:"Helps skin hold water and keeps its protective barrier strong.",m:"Fats that skin makes naturally. Cosmetic ones are grown by fermentation or made from plants.",t:"Very gentle and good for dry skin."},
+{n:"Titanium dioxide",a:["titanium dioxide","ci 77891"],f:"Mineral sunscreen and white pigment",s:"g",e:"m",h:"Blocks UV rays and gives sunscreen and makeup a white opacity.",m:"A white mineral powder made from titanium ore.",t:"Safe on skin in creams. Avoid breathing in loose powders. Mining has an environmental cost."},
+{n:"Cetyl alcohol",a:["cetyl alcohol","cetearyl alcohol"],f:"Thickener and softener",s:"g",e:"m",h:"Makes creams smooth and thick and softens skin.",m:"A fatty alcohol made from coconut or palm oil. It is not the drying kind of alcohol.",t:"Gentle. Check the palm oil source."},
+{n:"Citric acid",a:["citric acid"],f:"pH adjuster",s:"g",e:"g",h:"Keeps the product at the right acidity so it works and stays stable.",m:"Made by fermenting sugars with a mould, as in lemons’ natural acid.",t:"Safe in the small amounts used."},
+{n:"Denatured alcohol",a:["alcohol denat","alcohol denat.","denatured alcohol","sd alcohol"],f:"Quick-drying solvent",s:"m",e:"m",h:"Helps products dry fast and feel light.",m:"Ethanol from fermented sugars or grains, made undrinkable.",t:"Can dry out and sting sensitive skin."},
+{n:"Triclosan",a:["triclosan"],f:"Antibacterial agent",s:"b",e:"b",h:"Kills bacteria, once used in soaps and toothpaste.",m:"A lab-made chlorinated chemical.",t:"Restricted or banned in many places. It builds up in rivers and can harm water life.",w:"Plain soap and water"}
+];
+var SL={g:"skin-safe",m:"use with care",b:"avoid"},EL={g:"planet-kind",m:"mixed impact",b:"hard on the planet"},PT={g:3,m:2,b:1};
+function $(i){return document.getElementById(i)}
+function mk(t,c,x){var e=document.createElement(t);if(c)e.className=c;if(x!==undefined)e.textContent=x;return e}
+function part(c,h,x){var d=mk("div","part "+c);d.appendChild(mk("b","",h));d.appendChild(mk("span","",x));return d}
+function card(d,i,label){var el=mk("details","it"),s=mk("summary");
+ s.appendChild(mk("span","num",i+"."));s.appendChild(document.createTextNode(label||d.n));s.appendChild(document.createElement("br"));
+ s.appendChild(mk("span","chipt "+d.s,"skin: "+SL[d.s]));s.appendChild(mk("span","chipt "+d.e,"🌍 "+EL[d.e]));el.appendChild(s);
+ el.appendChild(part("p1","what it helps with",d.h));el.appendChild(part("p2","what it’s made of",d.m));el.appendChild(part("p3","safe and sustainable?",SL[d.s]+" for skin. "+EL[d.e]+". "+d.t));
+ if(d.w)el.appendChild(part("p4","greener swap",d.w));return el}
+function find(x){x=x.trim().toLowerCase();var i,j;
+ for(i=0;i<DB.length;i++){if(DB[i].a.indexOf(x)>-1||DB[i].n.toLowerCase()===x)return DB[i]}
+ for(i=0;i<DB.length;i++){for(j=0;j<DB[i].a.length;j++){if(new RegExp("(^|[^a-z])"+DB[i].a[j]+"([^a-z]|$)").test(x))return DB[i]}}return null}
+function decode(text){var out=$("results");out.textContent="";
+ text=text.replace(/^[\s\S]*?ingredients?\s*[:\-]/i,"").replace(/\.\s*$/,"");
+ var raw=text.split(/[,;\n]/).map(function(s){return s.trim()}).filter(Boolean);
+ if(!raw.length){out.appendChild(mk("p","","no ingredients found. try a clearer photo or type them in."));return}
+ var pts=0,known=0,flags=0,list=mk("div");
+ raw.forEach(function(r,i){var d=find(r);
+  if(d){known++;pts+=PT[d.e];if(d.s==="b"||d.e==="b")flags++;list.appendChild(card(d,i+1,r))}
+  else{var u=mk("details","it"),s=mk("summary");s.appendChild(mk("span","num",(i+1)+"."));s.appendChild(document.createTextNode(r));u.appendChild(s);u.appendChild(part("p3","not in our library yet","we haven’t covered this one. check it on a trusted database like CosIng."));list.appendChild(u)}});
+ if(known){var n=Math.round(pts/known),sc=mk("div","score","planet score: "+"🌿".repeat(n)+" · "+flags+" flagged · "+known+" of "+raw.length+" decoded");out.appendChild(sc)}
+ out.appendChild(list)}
+$("ph").onchange=async function(e){var f=e.target.files[0];if(!f)return;
+ var img=mk("img");img.src=URL.createObjectURL(f);img.alt="your uploaded ingredient list";$("drop").textContent="";$("drop").appendChild(img);$("drop").appendChild($("ph"));
+ $("st").textContent="reading your photo… this can take 10–30 seconds.";
+ try{var r=await Tesseract.recognize(f,"eng"),t=r.data.text.replace(/\s+/g," ").trim();
+  $("txt").value=t;$("fix").hidden=false;$("st").textContent="done! check the text for mistakes, fix it, then decode again if needed.";decode(t)}
+ catch(x){$("st").textContent="couldn’t read that photo. try a brighter, clearer one or search by name."}};
+$("again").onclick=function(){decode($("txt").value)};
+$("q").oninput=function(e){var q=e.target.value.trim().toLowerCase(),out=$("results");out.textContent="";if(!q){out.appendChild(mk("p","","your results will show up here."));return}
+ var m=DB.filter(function(d){return(d.n+" "+d.a.join(" ")).toLowerCase().indexOf(q)>-1});
+ if(!m.length){out.appendChild(mk("p","","no match yet. try another spelling."));return}
+ m.forEach(function(d,i){out.appendChild(card(d,i+1))})};
+var SWAPS=[["plastic microbeads","walnut shell powder or sugar"],["chemical sunscreen filters (oxybenzone)","zinc oxide sunscreen"],["uncertified palm oil","RSPO-certified or palm-free"],["fragrance","fragrance-free products"],["plastic bottle","refill pouch or solid bar"],["single-use cotton pads","washable cloth pads"]];
+SWAPS.forEach(function(s){var r=mk("div","sw");r.appendChild(mk("span","f",s[0]));r.appendChild(mk("span","","→"));r.appendChild(mk("span","t",s[1]));$("swl").appendChild(r)});
+if(VIDEO_ID){var v=$("vid");v.textContent="";var fr=mk("iframe");fr.src="https://www.youtube-nocookie.com/embed/"+encodeURIComponent(VIDEO_ID);fr.title="Behind the Label intro video";fr.allowFullscreen=true;v.appendChild(fr)}
+[["visitors","people visited"],["likes","people liked it"],["decoded","labels decoded"]].forEach(function(s){var t=mk("div","stat");t.appendChild(mk("div","hd",STATS[s[0]]||"soon"));t.appendChild(mk("div","",s[1]));$("statl").appendChild(t)});
+if(COMMENTS.length){COMMENTS.forEach(function(c){var n=mk("div","note");n.appendChild(mk("p","","“"+c.text+"”"));n.appendChild(mk("p","hint","— "+(c.who||"a reader")));$("cmt").appendChild(n)})}
+else{var n0=mk("div","note");n0.appendChild(mk("p","","reviews from people who tried the site will appear here."));$("cmt").appendChild(n0)}
+if(FEEDBACK_URL){var a=mk("a","","");a.href=FEEDBACK_URL;a.appendChild(mk("button","go","💬 share your feedback"));$("fbrow").appendChild(a)}
+var MY=[["“chemical-free” products are safer","myth. everything, even water, is made of chemicals. what matters is which ingredient and how much."],["natural always means safe and green","myth. natural things can cause allergies, and some, like unsustainable palm oil, harm forests. synthetic ones can be gentle and low impact."],["if it tingles, it’s working","mostly myth. tingling or stinging is often irritation. a product shouldn’t hurt, so stop if it burns."],["more foam means cleaner","myth. foam comes from added ingredients and doesn’t show how well it cleans. strong foamers can dry skin out."],["expensive means better","myth. price pays for branding and packaging as much as ingredients. read the label instead."],["fast-acting fairness creams are just strong","danger! some unregulated ones contain banned mercury. avoid unlabelled creams and tell a trusted adult."]];
+MY.forEach(function(m){var b=mk("button","flip");b.setAttribute("aria-pressed","false");b.setAttribute("aria-label","myth card: "+m[0]);var i=mk("div","fi");i.appendChild(mk("div","fa",m[0]));i.appendChild(mk("div","fb",m[1]));b.appendChild(i);b.onclick=function(){var o=b.classList.toggle("on");b.setAttribute("aria-pressed",o)};$("mythg").appendChild(b)});
+if(POSTER_IMG){var pp=document.querySelector(".poster"),pi=mk("img");pi.src=POSTER_IMG;pi.alt="poster: how to read a cosmetic label";pi.style.cssText="width:100%;display:block;border-radius:14px";pp.textContent="";pp.style.padding="10px";pp.appendChild(pi)}
+if(!STATS.visitors&&!STATS.likes&&!STATS.decoded&&!COMMENTS.length&&!FEEDBACK_URL){$("stats").hidden=true;$("navstats").hidden=true}
+</script></body></html>
