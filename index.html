@@ -73,18 +73,64 @@ summary::after{content:"+";float:right;font-weight:800}details[open]>summary::af
 .fi{position:relative;width:100%;height:100%;transition:transform .5s;transform-style:preserve-3d}
 .flip.on .fi{transform:rotateY(180deg)}
 .fa,.fb{position:absolute;inset:0;backface-visibility:hidden;border:3px solid var(--ink);border-radius:22px;padding:16px;display:flex;align-items:center;justify-content:center;text-align:center}
-.fa{background:var(--pink);font:800 1.2rem/1.25 "Bricolage Grotesque"}.fb{transform:rotateY(180deg);background:var(--sun);font-size:.95rem;line-height:1.4}
+.fa{background:var(--pink);font:800 1.2rem/1.25 "Bricolage Grotesque"}.fb{transform:rotateY(180deg);background:#ffeaf2;font-size:.95rem;line-height:1.4}
 .cards .flip:nth-child(2n) .fa{background:var(--lil)}.cards .flip:nth-child(3n) .fa{background:var(--mint)}
+.cards .flip:nth-child(2n) .fb{background:#f0eaff}.cards .flip:nth-child(3n) .fb{background:#e5f8ef}
 .vc{background:#fff;border:2px solid var(--ink);border-radius:18px;overflow:hidden}
 .vt{display:block;position:relative;width:100%;aspect-ratio:16/9;border:0;border-radius:0;padding:0;background:#241c3d center/cover}
 .vt:hover{background-color:#241c3d}.vt span{position:absolute;inset:0;display:flex;align-items:center;justify-content:center;font-size:2.6rem;color:#fff}
 .vc iframe{width:100%;aspect-ratio:16/9;border:0;display:block}.vc p{margin:0;padding:10px 14px}
 .cmt a.btn{display:inline-block;margin-top:10px;text-decoration:none;border:2px solid var(--ink);border-radius:99px;padding:7px 16px;font-weight:600;color:var(--ink);background:#fff}
 @media(prefers-reduced-motion:reduce){.fi{transition:none}}
+.rep{background:#fff;border:3px solid var(--ink);border-radius:22px;padding:16px;margin-bottom:16px}.rep h3{font-size:1.3rem;margin:0 0 8px}.rep p,.part p{margin:6px 0 0}.hd2{font:800 1.2rem "Bricolage Grotesque";margin:18px 0 8px}
 footer{margin:70px 0 40px}footer .note{max-width:680px;font-size:.92rem}
 @media print{body *{visibility:hidden}.poster,.poster *{visibility:visible}.poster{position:absolute;left:0;top:0;width:100%;transform:none}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
-</style></head><body><div class="wrap">
+</style><style id="fx-style">
+/* ===== visual layer only: glass, motion, mouse effects ===== */
+html{scroll-padding-top:96px}
+header{position:sticky;top:10px;z-index:30;margin-top:12px;padding:10px 18px;border-radius:28px;background:rgba(255,255,255,.42);-webkit-backdrop-filter:blur(16px) saturate(160%);backdrop-filter:blur(16px) saturate(160%);border:1.5px solid rgba(255,255,255,.75);box-shadow:0 8px 30px rgba(36,28,61,.1),inset 0 1px 0 rgba(255,255,255,.8)}
+nav a{padding:4px 12px;margin-left:4px;border-radius:99px;text-decoration:none;transition:background .25s,transform .25s}
+nav a:hover{background:rgba(221,210,255,.85);text-decoration:none;transform:translateY(-1px)}
+.frame,.drop,details.it,.sw,.stat,.rep{background:radial-gradient(260px circle at var(--mx,-300px) var(--my,-300px),rgba(255,255,255,.92),rgba(255,255,255,0) 70%),rgba(255,255,255,.52);-webkit-backdrop-filter:blur(14px) saturate(160%);backdrop-filter:blur(14px) saturate(160%);box-shadow:0 12px 36px rgba(36,28,61,.12),inset 0 1px 0 rgba(255,255,255,.85)}
+.note{background:radial-gradient(240px circle at var(--mx,-300px) var(--my,-300px),rgba(255,255,255,.8),rgba(255,255,255,0) 70%),rgba(255,251,227,.8);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+input[type=search],textarea{background:rgba(255,255,255,.66);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:box-shadow .3s,background .3s}
+input[type=search]:focus,textarea:focus{background:rgba(255,255,255,.9);box-shadow:0 0 0 4px rgba(221,210,255,.8)}
+button{background:rgba(255,255,255,.7);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px);transition:background .25s,transform .25s,box-shadow .25s,translate .25s}
+button:hover{box-shadow:0 8px 20px rgba(36,28,61,.18)}button:active{scale:.95}
+.frame{transform:rotate(-.8deg) perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.stat{transform:perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.poster{transform:rotate(-.6deg) perspective(900px) rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg))}
+.frame,.stat,.poster,.sw,details.it{transition:transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+.sw:hover,details.it:hover{transform:translateY(-3px);box-shadow:0 18px 42px rgba(36,28,61,.18),inset 0 1px 0 rgba(255,255,255,.85)}
+.logo-l{animation:pop .9s cubic-bezier(.2,.8,.2,1) both,bob 7s ease-in-out .9s infinite}
+@keyframes bob{50%{translate:0 -10px}}
+@keyframes pop{from{opacity:0;translate:0 16px;scale:.97}to{opacity:1;translate:0 0;scale:1}}
+@keyframes fade{from{opacity:0;translate:0 -6px}to{opacity:1;translate:0 0}}
+#results>*{animation:pop .55s cubic-bezier(.2,.8,.2,1) both}
+#results>:nth-child(2){animation-delay:.07s}#results>:nth-child(3){animation-delay:.14s}#results>:nth-child(4){animation-delay:.21s}#results>:nth-child(5){animation-delay:.28s}#results>:nth-child(6){animation-delay:.35s}#results>:nth-child(n+7){animation-delay:.42s}
+.drop img{animation:pop .6s cubic-bezier(.2,.8,.2,1) both}
+details[open]>:not(summary){animation:fade .35s ease both}
+html.fx .rv{opacity:0;translate:0 28px;scale:.98;transition:opacity .8s ease,translate .8s cubic-bezier(.2,.8,.2,1),scale .8s cubic-bezier(.2,.8,.2,1),transform .35s cubic-bezier(.2,.8,.2,1),box-shadow .35s}
+html.fx .rv.in{opacity:1;translate:0 0;scale:1}
+.orb{position:fixed;z-index:-1;border-radius:50%;pointer-events:none;opacity:.75;animation:drift 14s ease-in-out infinite alternate;will-change:transform}
+.o-mint{background:radial-gradient(circle,#c8f0e0,rgba(200,240,224,0) 70%)}.o-lil{background:radial-gradient(circle,#ddd2ff,rgba(221,210,255,0) 70%)}
+.o-pink{background:radial-gradient(circle,#ffd3e4,rgba(255,211,228,0) 70%)}.o-sun{background:radial-gradient(circle,rgba(255,242,122,.7),rgba(255,242,122,0) 70%)}
+@keyframes drift{from{translate:0 0}to{translate:60px -44px}}
+#glow{position:fixed;left:0;top:0;width:440px;height:440px;border-radius:50%;pointer-events:none;z-index:-1;translate:-50% -50%;background:radial-gradient(circle,rgba(255,211,228,.85),rgba(221,210,255,.45) 45%,rgba(221,210,255,0) 70%);opacity:0;transition:opacity .6s}
+#cur,#dot{position:fixed;left:0;top:0;pointer-events:none;z-index:9999;border-radius:50%;translate:-50% -50%;opacity:0}
+#cur{width:36px;height:36px;border:2px solid var(--ink);transition:opacity .3s,width .25s,height .25s,background .25s}
+#cur.big{width:60px;height:60px;background:rgba(255,242,122,.35)}
+#dot{width:7px;height:7px;background:var(--ink);transition:opacity .3s}
+.mouse #cur{opacity:.55}.mouse #dot{opacity:1}.mouse #glow{opacity:1}
+#prog{position:fixed;left:0;top:0;height:4px;width:100%;transform-origin:0 50%;transform:scaleX(0);background:linear-gradient(90deg,#ffd3e4,#ddd2ff,#c8f0e0);z-index:50}
+.spk{position:fixed;width:9px;height:9px;border-radius:50%;pointer-events:none;z-index:9998;border:1.5px solid var(--ink);animation:spk .6s ease-out forwards}
+@keyframes spk{from{transform:translate(-50%,-50%) scale(1);opacity:1}to{transform:translate(calc(-50% + var(--dx)),calc(-50% + var(--dy))) scale(.2);opacity:0}}
+@supports not ((backdrop-filter:blur(1px)) or (-webkit-backdrop-filter:blur(1px))){.frame,.drop,details.it,.sw,.stat,.rep,header{background:#fff}.note{background:#fffbe3}}
+@media(prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{#cur,#dot,#glow,.orb,#prog,.spk{display:none!important}.poster{transform:none!important;-webkit-backdrop-filter:none;backdrop-filter:none}header{position:static}}
+</style>
+</head><body><div class="wrap">
 <header><span class="hd brand"><span class="logo-s"><svg viewBox="0 0 100 100" role="img" aria-label="Behind the Label logo: a flask with a leaf and a drop"><path d="M31 66h38l9 16c2 4-1 8-6 8H28c-5 0-8-4-6-8z" fill="#9fcfae"/><path d="M40 14h20v6h-3v20l21 37c3 6-1 13-8 13H30c-7 0-11-7-8-13l21-37V20h-3z" fill="none" stroke="#2f6b4a" stroke-width="4" stroke-linejoin="round"/><path d="M52 20C52 8 62 2 78 3c0 13-9 19-26 17z" fill="#4f8a5f"/><path d="M18 28c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#f2a1bb"/></svg></span> behind the label</span><nav><a href="#decode">decode</a><a href="#swaps">swaps</a><a href="#myths">myths</a><a href="#poster">poster</a><a href="#stats" id="navstats">stats</a></nav></header>
 
 <div class="logo-l"><svg viewBox="0 0 100 100" role="img" aria-label="Behind the Label logo: a flask with a leaf and a drop"><path d="M31 66h38l9 16c2 4-1 8-6 8H28c-5 0-8-4-6-8z" fill="#9fcfae"/><path d="M40 14h20v6h-3v20l21 37c3 6-1 13-8 13H30c-7 0-11-7-8-13l21-37V20h-3z" fill="none" stroke="#2f6b4a" stroke-width="4" stroke-linejoin="round"/><path d="M52 20C52 8 62 2 78 3c0 13-9 19-26 17z" fill="#4f8a5f"/><path d="M18 28c4 6 6 9 6 12a6 6 0 0 1-12 0c0-3 2-6 6-12z" fill="#f2a1bb"/></svg></div>
@@ -96,10 +142,11 @@ footer{margin:70px 0 40px}footer .note{max-width:680px;font-size:.92rem}
 <section id="decode"><h2>decode your <em>label</em></h2>
 <p class="sub">snap a photo of the ingredient list on the back of a product, or search an ingredient by name.</p>
 <div class="dec"><div>
+<p class="hint" style="margin:0 0 6px"><b>the pack says it’s for:</b></p><div class="row" id="stype" style="margin-top:0"></div>
 <label class="drop" id="drop"><span id="dropt">click to upload<br>a photo of the ingredients</span><input type="file" id="ph" accept="image/*" hidden></label>
 <input type="search" id="q" placeholder="🔍 search an ingredient (shea, retinol…)" aria-label="Search an ingredient">
 <p class="hint" id="st" aria-live="polite"></p>
-<div id="fix" hidden><textarea id="txt" aria-label="Text read from your photo"></textarea><div class="row"><button class="go" id="again">decode this text</button></div></div>
+<div id="fix"><textarea id="txt" aria-label="Ingredient text" placeholder="or type or paste the ingredient list here"></textarea><div class="row"><button class="go" id="again">decode this text</button></div></div>
 </div><div id="results" aria-live="polite"><p>your results will show up here.</p></div></div></section>
 
 <section id="swaps"><h2>eco <em>swaps</em></h2><p class="sub">small switches that are kinder to the planet.</p><div class="swaps" id="swl"></div></section>
@@ -179,22 +226,109 @@ function card(d,i,label){var el=mk("details","it"),s=mk("summary");
 function find(x){x=x.trim().toLowerCase();var i,j;
  for(i=0;i<DB.length;i++){if(DB[i].a.indexOf(x)>-1||DB[i].n.toLowerCase()===x)return DB[i]}
  for(i=0;i<DB.length;i++){for(j=0;j<DB[i].a.length;j++){if(new RegExp("(^|[^a-z])"+DB[i].a[j]+"([^a-z]|$)").test(x))return DB[i]}}return null}
-function decode(text){var out=$("results");out.textContent="";
+DB.push(
+{n:"Propylene glycol",a:["propylene glycol"],f:"Moisture-binding solvent",s:"g",e:"m",h:"Helps ingredients dissolve and draws water into skin.",m:"Made from petroleum chemicals, or from plant sugars in some products.",t:"Safe for most people at normal levels, but can irritate a few."},
+{n:"Butylene glycol",a:["butylene glycol"],f:"Moisture-binding solvent",s:"g",e:"m",h:"Helps ingredients dissolve and keeps products light.",m:"Usually made from petrochemicals, though some is made from fermented sugars.",t:"Well tolerated. Plant-based versions exist."},
+{n:"Caprylic/capric triglyceride",a:["caprylic/capric triglyceride","caprylic capric triglyceride"],f:"Light moisturiser",s:"g",e:"m",h:"Softens skin with a light, non-greasy feel.",m:"Made from coconut or palm fatty acids joined to glycerin.",t:"Gentle. Check the palm or coconut sourcing."},
+{n:"Stearic acid",a:["stearic acid"],f:"Thickener and softener",s:"g",e:"m",h:"Thickens creams and helps them feel smooth.",m:"A fatty acid from plant fats such as palm or coconut.",t:"Gentle. Check the palm oil source."},
+{n:"Xanthan gum",a:["xanthan gum"],f:"Thickener",s:"g",e:"g",h:"Keeps gels and lotions thick and evenly mixed.",m:"Made by feeding sugar to bacteria (fermentation).",t:"Very low risk."},
+{n:"Carbomer",a:["carbomer"],f:"Gel thickener",s:"g",e:"m",h:"Makes clear gels and creams thick and smooth.",m:"A lab-made polymer (a long plastic-like chain).",t:"Safe on skin, but it is fully synthetic."},
+{n:"Disodium EDTA",a:["disodium edta","edta","tetrasodium edta"],f:"Stabiliser",s:"g",e:"m",h:"Stops metals in water from spoiling the product.",m:"Made in a lab from chemicals.",t:"Safe on skin, but it breaks down slowly in water."},
+{n:"Allantoin",a:["allantoin"],f:"Soothing ingredient",s:"g",e:"g",h:"Soothes and softens skin.",m:"Found in comfrey plants and also made in labs.",t:"Very gentle."},
+{n:"Bisabolol",a:["bisabolol","alpha-bisabolol"],f:"Calming ingredient",s:"g",e:"g",h:"Calms redness and irritation.",m:"Originally from chamomile, now often made from plants or in labs.",t:"Gentle, though people allergic to daisy-family plants should be careful."},
+{n:"Tea tree oil",a:["melaleuca alternifolia leaf oil","tea tree oil","melaleuca alternifolia oil"],f:"Plant antibacterial",s:"m",e:"g",h:"Helps fight acne-causing bacteria.",m:"Steam-distilled from the leaves of the Australian tea tree.",t:"Can irritate or cause allergy, especially undiluted."},
+{n:"Mineral oil / petrolatum",a:["mineral oil","paraffinum liquidum","petrolatum","petroleum jelly","paraffin"],f:"Seals in moisture",s:"g",e:"b",h:"Forms a barrier that stops skin losing water.",m:"Refined from petroleum (crude oil).",t:"Cosmetic grades are highly refined and safe on skin, but they come from fossil fuels.",w:"Plant-based balms (check the sourcing)"},
+{n:"Coconut oil",a:["cocos nucifera oil","coconut oil"],f:"Rich plant oil",s:"m",e:"m",h:"Moisturises dry skin and hair.",m:"Pressed from the flesh of coconuts.",t:"Can clog pores in some people with oily or acne-prone skin."},
+{n:"Kaolin",a:["kaolin","kaolin clay"],f:"Oil-absorbing clay",s:"g",e:"m",h:"Soaks up extra oil and dirt in masks and cleansers.",m:"A soft white clay dug from the ground.",t:"Gentle, but can dry out dry skin. Mining has a land cost."},
+{n:"Urea",a:["urea"],f:"Hydrator",s:"g",e:"g",h:"Draws in water and gently softens rough skin.",m:"Made in a lab (it is also a natural part of skin).",t:"Well tolerated at low levels, but can sting broken skin."},
+{n:"Decyl glucoside",a:["decyl glucoside","coco-glucoside","lauryl glucoside"],f:"Mild cleanser",s:"g",e:"m",h:"Cleans gently and foams softly.",m:"Made from plant sugars and fatty alcohols from coconut or palm.",t:"Very mild. Check the palm or coconut sourcing."}
+);
+// skin-type effects: [oily, dry, sensitive, reason]  (1 helps, -1 may not suit)
+var SK={
+"Glycerin":[0,1,1,"draws water into skin without feeling oily"],
+"Hyaluronic acid":[1,1,1,"hydrates without adding oil"],
+"Niacinamide":[1,0,1,"helps balance oil and calm redness"],
+"Retinol":[1,-1,-1,"helps clogged pores but can dry and irritate"],
+"Salicylic acid":[1,-1,-1,"clears oily pores but can dry or sting"],
+"Sodium lauryl sulfate":[0,-1,-1,"a strong cleanser that can strip and irritate"],
+"Dimethicone":[0,1,0,"gives a smooth, protective feel"],
+"Polyethylene":[0,0,-1,"rough plastic beads can scratch skin"],
+"Zinc oxide":[0,0,1,"a gentle mineral that sits on top of skin"],
+"Oxybenzone":[0,0,-1,"a chemical filter that can cause reactions"],
+"Fragrance":[0,0,-1,"a common cause of skin reactions"],
+"Shea butter":[-1,1,0,"rich and heavy: great for dry skin, greasy on oily skin"],
+"Panthenol":[0,1,1,"soothes and hydrates"],
+"Squalane":[0,1,1,"a light oil that moisturises without feeling heavy"],
+"Jojoba oil":[0,1,0,"similar to skin’s own oil, so it moisturises"],
+"Aloe vera":[1,0,1,"a light, cooling gel that soothes without grease"],
+"Vitamin C":[1,0,-1,"brightens and protects but can sting"],
+"Lactic acid":[1,0,-1,"gently removes dead skin but can sting"],
+"Glycolic acid":[1,-1,-1,"a stronger exfoliating acid that can dry and irritate"],
+"Ceramides":[0,1,1,"rebuild the skin barrier"],
+"Cetyl alcohol":[0,1,0,"a fatty softener that makes creams rich"],
+"Denatured alcohol":[0,-1,-1,"can dry out and sting skin"],
+"Triclosan":[0,0,-1,"can irritate skin"],
+"Mineral oil / petrolatum":[-1,1,0,"seals in moisture: good for dry skin, heavy on oily skin"],
+"Coconut oil":[-1,1,0,"a rich oil that can clog pores in some oily skin"],
+"Kaolin":[1,-1,0,"a clay that soaks up oil but can over-dry"],
+"Tea tree oil":[1,-1,-1,"fights acne bacteria but can dry or irritate"],
+"Allantoin":[0,1,1,"soothes and softens"],
+"Bisabolol":[0,0,1,"a calming ingredient from chamomile"],
+"Urea":[0,1,0,"holds water in dry skin"],
+"Caprylic/capric triglyceride":[0,1,0,"a light, silky moisturiser"],
+"Decyl glucoside":[0,0,1,"a mild cleanser"]};
+var KEY=["Niacinamide","Hyaluronic acid","Retinol","Salicylic acid","Vitamin C","Lactic acid","Glycolic acid","Ceramides","Panthenol","Zinc oxide","Titanium dioxide","Squalane","Aloe vera","Tea tree oil","Allantoin","Bisabolol","Urea","Kaolin","Shea butter","Jojoba oil","Tocopherol","Mineral oil / petrolatum","Coconut oil","Glycerin"];
+var GUIDE={
+oily:{look:["Niacinamide","Salicylic acid","Hyaluronic acid","Glycerin","Kaolin","Aloe vera"],tip:"Light gels and lotions usually suit oily skin better than thick creams. “Oil-free” and “non-comedogenic” are helpful hints, but they aren’t strictly regulated, so check the ingredient list too."},
+dry:{look:["Ceramides","Hyaluronic acid","Glycerin","Panthenol","Squalane","Shea butter","Urea"],tip:"Look for creams that add moisture and seal it in. Go gently with strong cleansers and acids."},
+sensitive:{look:["Ceramides","Panthenol","Allantoin","Bisabolol","Aloe vera","Zinc oxide"],tip:"Shorter ingredient lists and fragrance-free products are usually safer bets. Patch-test new products on a small area first."}};
+var ST="",LAST=null;
+function has(items,n){return items.some(function(it){return it.d&&it.d.n===n})}
+function fit(items,ti){var sc=0;items.forEach(function(it,i){if(it.d&&SK[it.d.n])sc+=(i<5?2:1)*SK[it.d.n][ti]});return sc}
+function skinBlock(items,t){var ti={oily:0,dry:1,sensitive:2}[t],sc=fit(items,ti),v=sc>=2?"a good fit":sc<=-2?"may not suit":"a mixed fit";
+ var box=mk("div","part p2"),help=[],bad=[];box.appendChild(mk("b","","for "+t+" skin: "+v));
+ items.forEach(function(it){if(!it.d||!SK[it.d.n])return;var g=SK[it.d.n],tx=it.d.n+" ("+g[3]+")";if(g[ti]>0&&help.indexOf(tx)<0)help.push(tx);if(g[ti]<0&&bad.indexOf(tx)<0)bad.push(tx)});
+ if(help.length)box.appendChild(mk("p","","✅ what helps: "+help.slice(0,4).join("; ")+"."));
+ if(bad.length)box.appendChild(mk("p","","⚠️ what may not suit: "+bad.slice(0,4).join("; ")+"."));
+ if(!help.length&&!bad.length)box.appendChild(mk("p","","we didn’t recognise enough ingredients to say much about this skin type."));
+ var g=GUIDE[t],found=g.look.filter(function(n){return has(items,n)});
+ box.appendChild(mk("p","","what to look for in "+t+" skin products: "+g.look.join(", ")+". found in this product: "+(found.length?found.join(", "):"none of these")+"."));
+ box.appendChild(mk("p","",g.tip));return box}
+function unk(r,i){var u=mk("details","it"),s=mk("summary");s.appendChild(mk("span","num",(i+1)+"."));s.appendChild(document.createTextNode(r));u.appendChild(s);u.appendChild(part("p3","not in our library yet","we haven’t covered this one yet. check it on a trusted database like CosIng."));return u}
+function report(items){var out=$("results");out.textContent="";LAST=items;
+ if(!items.length){out.appendChild(mk("p","","no ingredients found. try a clearer photo, or type them in."));return}
+ var known=items.filter(function(it){return it.d}),rp=mk("div","rep");rp.appendChild(mk("h3","","product report"));
+ rp.appendChild(mk("p","","we recognised "+known.length+" of "+items.length+" ingredients, and this report is based on those. ingredients are listed from most to least, so the first few count most."));
+ if(!known.length){out.appendChild(rp);out.appendChild(mk("p","","none of these are in our library yet. the library grows every week."));return}
+ (ST?[ST]:["oily","dry","sensitive"]).forEach(function(t){rp.appendChild(skinBlock(items,t))});
+ var pts=0,eb=[],sf=[],cr=[];
+ known.forEach(function(it){var d=it.d;pts+=PT[d.e];if(d.e==="b"&&eb.indexOf(d.n)<0)eb.push(d.n);if(d.s==="b"&&sf.indexOf(d.n)<0)sf.push(d.n);if(d.s==="m"&&cr.indexOf(d.n)<0)cr.push(d.n)});
+ var avg=pts/known.length,n=avg>=2.5?3:avg>=1.8?2:1,eco=mk("div","part p1");
+ eco.appendChild(mk("b","","planet score: "+"🌿".repeat(n)+" "+(n===3?"mostly planet-kind":n===2?"mixed impact":"hard on the planet")));
+ eco.appendChild(mk("p","",eb.length?"biggest concerns: "+eb.join(", ")+".":"no high-impact ingredients among the ones we recognised."));
+ eco.appendChild(mk("p","","this covers the ingredients only. check the packaging too: refills, glass, aluminium and recycled materials are kinder than mixed plastics."));
+ rp.appendChild(eco);
+ var sa=mk("div","part p3");sa.appendChild(mk("b","","safety on skin"));
+ sa.appendChild(mk("p","",sf.length?"🚫 avoid: "+sf.join(", ")+".":"no “avoid” ingredients among the ones we recognised."));
+ if(cr.length)sa.appendChild(mk("p","","⚠️ use with care: "+cr.join(", ")+"."));
+ rp.appendChild(sa);out.appendChild(rp);
+ out.appendChild(mk("div","hd2","key ingredients"));var seen=[],kc=0;
+ items.forEach(function(it,i){var d=it.d;if(d&&(KEY.indexOf(d.n)>-1||d.s!=="g"||d.e==="b")&&seen.indexOf(d.n)<0&&kc<8){seen.push(d.n);kc++;out.appendChild(card(d,i+1,it.raw))}});
+ if(!kc)out.appendChild(mk("p","","no key ingredients recognised yet. try a clearer photo or type the list in."));
+ else out.appendChild(mk("p","hint","we left out the other "+(items.length-kc)+" ingredients (like water, thickeners and ones we don’t cover yet) to keep this to what matters most."))}
+function decode(text){
  text=text.replace(/^[\s\S]*?ingredients?\s*[:\-]/i,"").replace(/\.\s*$/,"");
- var raw=text.split(/[,;\n]/).map(function(s){return s.trim()}).filter(Boolean);
- if(!raw.length){out.appendChild(mk("p","","no ingredients found. try a clearer photo or type them in."));return}
- var pts=0,known=0,flags=0,list=mk("div");
- raw.forEach(function(r,i){var d=find(r);
-  if(d){known++;pts+=PT[d.e];if(d.s==="b"||d.e==="b")flags++;list.appendChild(card(d,i+1,r))}
-  else{var u=mk("details","it"),s=mk("summary");s.appendChild(mk("span","num",(i+1)+"."));s.appendChild(document.createTextNode(r));u.appendChild(s);u.appendChild(part("p3","not in our library yet","we haven’t covered this one. check it on a trusted database like CosIng."));list.appendChild(u)}});
- if(known){var n=Math.round(pts/known),sc=mk("div","score","planet score: "+"🌿".repeat(n)+" · "+flags+" flagged · "+known+" of "+raw.length+" decoded");out.appendChild(sc)}
- out.appendChild(list)}
-$("ph").onchange=async function(e){var f=e.target.files[0];if(!f)return;
- var img=mk("img");img.src=URL.createObjectURL(f);img.alt="your uploaded ingredient list";$("drop").textContent="";$("drop").appendChild(img);$("drop").appendChild($("ph"));
- $("st").textContent="reading your photo… this can take 10–30 seconds.";
- try{var r=await Tesseract.recognize(f,"eng"),t=r.data.text.replace(/\s+/g," ").trim();
-  $("txt").value=t;$("fix").hidden=false;$("st").textContent="done! check the text for mistakes, fix it, then decode again if needed.";decode(t)}
- catch(x){$("st").textContent="couldn’t read that photo. try a brighter, clearer one or search by name."}};
+ report(text.split(/[,;\n]/).map(function(s){return s.trim()}).filter(Boolean).map(function(r){return{raw:r,d:find(r)}}))}
+[["","not sure"],["oily","oily"],["dry","dry"],["sensitive","sensitive"]].forEach(function(t){var b=mk("button","chip"+(t[0]===""?" on":""),t[1]);
+ b.onclick=function(){ST=t[0];[].forEach.call($("stype").children,function(c){c.classList.remove("on")});b.classList.add("on");if(LAST)report(LAST)};$("stype").appendChild(b)});
+$("ph").onchange=async function(e){var f=e.target.files[0],inp=$("ph"),dr=$("drop");if(!f)return;
+ var img=mk("img");img.src=URL.createObjectURL(f);img.alt="your uploaded ingredient list";dr.textContent="";dr.appendChild(img);dr.appendChild(inp);
+ if(typeof Tesseract==="undefined"){$("st").textContent="the photo reader couldn’t load (it needs internet). type or paste the ingredients below instead.";return}
+ $("st").textContent="reading your photo… this can take up to 30 seconds the first time.";
+ try{var r=await Tesseract.recognize(f,"eng"),t=r.data.text.replace(/\s+/g," ").trim();$("txt").value=t;
+  if(t.length<15){$("st").textContent="we couldn’t find much text. try a brighter, closer, straighter photo, or type the ingredients below.";return}
+  $("st").textContent="done! check the text below for mistakes. if you fix something, press decode this text.";decode(t)}
+ catch(x){$("st").textContent="couldn’t read that photo. try a clearer one, or type the ingredients below."}};
 $("again").onclick=function(){decode($("txt").value)};
 $("q").oninput=function(e){var q=e.target.value.trim().toLowerCase(),out=$("results");out.textContent="";if(!q){out.appendChild(mk("p","","your results will show up here."));return}
  var m=DB.filter(function(d){return(d.n+" "+d.a.join(" ")).toLowerCase().indexOf(q)>-1});
@@ -208,7 +342,42 @@ if(COMMENTS.length){COMMENTS.forEach(function(c){var n=mk("div","note");n.append
 else{var n0=mk("div","note");n0.appendChild(mk("p","","reviews from people who tried the site will appear here."));$("cmt").appendChild(n0)}
 if(FEEDBACK_URL){var a=mk("a","","");a.href=FEEDBACK_URL;a.appendChild(mk("button","go","💬 share your feedback"));$("fbrow").appendChild(a)}
 var MY=[["“chemical-free” products are safer","myth. everything, even water, is made of chemicals. what matters is which ingredient and how much."],["natural always means safe and green","myth. natural things can cause allergies, and some, like unsustainable palm oil, harm forests. synthetic ones can be gentle and low impact."],["if it tingles, it’s working","mostly myth. tingling or stinging is often irritation. a product shouldn’t hurt, so stop if it burns."],["more foam means cleaner","myth. foam comes from added ingredients and doesn’t show how well it cleans. strong foamers can dry skin out."],["expensive means better","myth. price pays for branding and packaging as much as ingredients. read the label instead."],["fast-acting fairness creams are just strong","danger! some unregulated ones contain banned mercury. avoid unlabelled creams and tell a trusted adult."]];
-MY.forEach(function(m){var b=mk("button","flip");b.setAttribute("aria-pressed","false");b.setAttribute("aria-label","myth card: "+m[0]);var i=mk("div","fi");i.appendChild(mk("div","fa",m[0]));i.appendChild(mk("div","fb",m[1]));b.appendChild(i);b.onclick=function(){var o=b.classList.toggle("on");b.setAttribute("aria-pressed",o)};$("mythg").appendChild(b)});
+MY.forEach(function(m){var b=mk("button","flip");b.setAttribute("aria-pressed","false");b.setAttribute("aria-label","myth card: "+m[0]);var i=mk("div","fi");i.appendChild(mk("div","fa",m[0]));i.appendChild(mk("div","fb",m[1]));b.appendChild(i);b.onclick=function(){var o=!b.classList.contains("on");[].forEach.call($("mythg").children,function(c){c.classList.remove("on");c.setAttribute("aria-pressed","false")});if(o){b.classList.add("on");b.setAttribute("aria-pressed","true")}};$("mythg").appendChild(b)});
 if(POSTER_IMG){var pp=document.querySelector(".poster"),pi=mk("img");pi.src=POSTER_IMG;pi.alt="poster: how to read a cosmetic label";pi.style.cssText="width:100%;display:block;border-radius:14px";pp.textContent="";pp.style.padding="10px";pp.appendChild(pi)}
 if(!STATS.visitors&&!STATS.likes&&!STATS.decoded&&!COMMENTS.length&&!FEEDBACK_URL){$("stats").hidden=true;$("navstats").hidden=true}
-</script></body></html>
+</script><script>
+/* visual layer only: scroll progress, reveals, glass orbs, mouse effects. No site logic is touched. */
+(function(){
+var d=document,root=d.documentElement,rm=matchMedia("(prefers-reduced-motion: reduce)").matches,fine=matchMedia("(hover:hover) and (pointer:fine)").matches;
+var pr=d.createElement("div");pr.id="prog";d.body.appendChild(pr);
+function prog(){var h=root.scrollHeight-innerHeight;pr.style.transform="scaleX("+(h>0?Math.min(1,scrollY/h):0)+")"}
+addEventListener("scroll",prog,{passive:true});prog();
+if(rm)return;
+root.classList.add("fx");
+var orbs=[["mint",340,12,14],["lil",300,78,22],["pink",260,26,76],["sun",220,84,82]].map(function(o,i){var e=d.createElement("div");e.className="orb o-"+o[0];e.style.cssText="width:"+o[1]+"px;height:"+o[1]+"px;left:"+o[2]+"%;top:"+o[3]+"%;animation-delay:-"+(i*3)+"s";d.body.appendChild(e);return e});
+var els=[].slice.call(d.querySelectorAll("h1,.tag,section h2,section .sub,.frame,.note,.dec>div:not(#results),.sw,.flip,.poster,.stat,footer .note"));
+if("IntersectionObserver" in window){
+ var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){var t=e.target;t.classList.add("in");io.unobserve(t);setTimeout(function(){t.style.transitionDelay=""},1300)}})},{threshold:.1,rootMargin:"0px 0px -5% 0px"});
+ els.forEach(function(el,i){el.classList.add("rv");el.style.transitionDelay=((i%5)*70)+"ms";io.observe(el)})}
+if(!fine)return;
+var cur=d.createElement("div"),dot=d.createElement("div"),gl=d.createElement("div");cur.id="cur";dot.id="dot";gl.id="glow";
+d.body.appendChild(gl);d.body.appendChild(cur);d.body.appendChild(dot);
+var mx=innerWidth/2,my=innerHeight/2,cx=mx,cy=my,gx=mx,gy=my,mag=null,GL=".frame,.note,.drop,details.it,.sw,.stat,.rep",TL=".frame,.stat,.poster";
+addEventListener("pointermove",function(e){mx=e.clientX;my=e.clientY;root.classList.add("mouse");
+ var t=e.target;if(!t.closest)return;
+ cur.classList.toggle("big",!!t.closest("a,button,summary,label,input,textarea"));
+ var g=t.closest(GL);if(g){var r=g.getBoundingClientRect();g.style.setProperty("--mx",(mx-r.left)+"px");g.style.setProperty("--my",(my-r.top)+"px")}
+ var tl=t.closest(TL);if(tl){var q=tl.getBoundingClientRect();tl.style.setProperty("--ry",(((mx-q.left)/q.width-.5)*7).toFixed(2)+"deg");tl.style.setProperty("--rx",((.5-(my-q.top)/q.height)*7).toFixed(2)+"deg")}
+ var b=t.closest(".go");if(b){var k=b.getBoundingClientRect();b.style.translate=((mx-k.left-k.width/2)*.18)+"px "+((my-k.top-k.height/2)*.25)+"px";mag=b}else if(mag){mag.style.translate="";mag=null}
+},{passive:true});
+[].forEach.call(d.querySelectorAll(TL),function(el){el.addEventListener("pointerleave",function(){el.style.setProperty("--rx","0deg");el.style.setProperty("--ry","0deg")})});
+root.addEventListener("mouseleave",function(){root.classList.remove("mouse")});
+addEventListener("pointerdown",function(e){var c=["#ffd3e4","#c8f0e0","#fff27a","#ddd2ff"];for(var i=0;i<7;i++){var s=d.createElement("span"),a=Math.PI*2*i/7+Math.random()*.6,m=26+Math.random()*26;s.className="spk";s.style.cssText="left:"+e.clientX+"px;top:"+e.clientY+"px;--dx:"+Math.cos(a)*m+"px;--dy:"+Math.sin(a)*m+"px;background:"+c[i%4];d.body.appendChild(s);setTimeout(function(x){x.remove()},650,s)}});
+function loop(){cx+=(mx-cx)*.22;cy+=(my-cy)*.22;gx+=(mx-gx)*.06;gy+=(my-gy)*.06;
+ cur.style.transform="translate3d("+cx+"px,"+cy+"px,0)";dot.style.transform="translate3d("+mx+"px,"+my+"px,0)";gl.style.transform="translate3d("+gx+"px,"+gy+"px,0)";
+ var nx=mx/innerWidth-.5,ny=my/innerHeight-.5;orbs.forEach(function(o,i){var k=(i+1)*14;o.style.transform="translate3d("+(-nx*k)+"px,"+(-ny*k)+"px,0)"});
+ requestAnimationFrame(loop)}
+requestAnimationFrame(loop);
+})();
+</script>
+</body></html>
